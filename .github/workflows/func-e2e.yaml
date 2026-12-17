@@ -38,8 +38,10 @@ jobs:
     permissions:
       contents: read
     # Not pinned to a commit: it should test against func main.
-    uses: knative/func/.github/workflows/middleware-e2e.yaml@main
+    uses: gauron99/func/.github/workflows/middleware-e2e.yaml@func54
     with:
       runtime: python
       middleware-repository: ${{ github.repository }}
       middleware-ref: ${{ github.sha }}
+      func-repository: gauron99/func
+      func-ref: func54
